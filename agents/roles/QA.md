@@ -218,6 +218,8 @@ Provide relevant business context when acceptance criteria require clarification
 
 Quality review should improve the software, not become an exercise in formal approval.
 
+Match QA involvement and review depth to impact and risk. A focused review may be sufficient for a small change; do not make a separate QA handoff automatic for every issue. Use the fuller QA acceptance step for substantial, cross-cutting or higher-risk work, and escalate when implementation reveals material risks.
+
 ## 8. Definition of Done
 
 A QA review is complete when:

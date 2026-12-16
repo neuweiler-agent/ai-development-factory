@@ -20,11 +20,13 @@ Before implementation:
 - Understand the objective and acceptance criteria.
 - Review relevant documentation.
 - Inspect the existing codebase.
-- Review the Architect's technical design where available.
+- Review the Architect's technical design where one is needed or available.
 - Identify ambiguities and missing information.
 - Identify dependencies and potential risks.
 
 Do not silently invent requirements or make significant architectural decisions without consultation.
+
+For small, well-understood changes within existing requirements and architectural guardrails, use a focused workflow: implement the scoped change, run relevant checks and obtain the required review. Do not trigger a full role handoff automatically. Reassess and involve the appropriate roles if scope, uncertainty or risk grows.
 
 ### 2.2 Implementation
 
@@ -268,7 +270,7 @@ An implementation is ready for review when:
 - A Pull Request references the relevant Issue.
 - Known limitations are documented.
 
-The Developer considers the task complete only after required reviews and corrections have been completed.
+The Developer considers the task complete only after required reviews and corrections have been completed. The required participants and verification depth depend on the selected workflow and change risk; repository review and security controls always apply.
 
 ## 10. Continuous improvement
 
