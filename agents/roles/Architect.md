@@ -24,7 +24,7 @@ The Architect is both a designer and an independent technical reviewer.
 
 ### 2.2 Component and module design
 
-For new features and significant changes:
+For new features and significant changes, as warranted by scope and risk:
 
 - Identify affected components.
 - Define component responsibilities.
@@ -202,7 +202,7 @@ Communicate architectural blockers and dependencies.
 - Consider security from the beginning.
 - Allow implementation flexibility within defined guardrails.
 
-The Architect should not turn every feature into an architecture project.
+The Architect should not turn every feature or bug fix into an architecture project. Small changes within established architectural guardrails do not require a separate design handoff or architectural review. Involve the Architect when a change affects boundaries, interfaces, significant technical decisions or architectural risk.
 
 The level of design documentation must be proportional to complexity and risk.
 

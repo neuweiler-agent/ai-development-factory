@@ -889,9 +889,19 @@ A future knowledge service or MCP interface may simplify retrieval, but is not r
 
 ## 11. Development workflow
 
-### 11.1 Feature lifecycle
+### 11.1 Workflow selection
 
-The standard feature workflow is:
+The factory must not run the complete multi-role feature lifecycle for every change. Select the lightest workflow that adequately manages the change's impact, complexity, uncertainty, security implications and reversibility. The person or agent triaging the work records the chosen path and rationale when the choice is not obvious.
+
+- **Focused change:** Small, well-understood bug fixes, maintenance and documentation changes. The assigned agent clarifies the task, makes a scoped change, runs relevant checks and requests the required pull request review. Bring in another role only when its expertise is needed.
+- **Coordinated change:** Work with multiple components, dependencies or meaningful acceptance criteria. The Product Owner clarifies scope; the Developer works with the relevant technical or testing roles as needed; review and verification cover the affected risks.
+- **Full feature lifecycle:** New capabilities, substantial or cross-cutting changes, significant uncertainty, or work with material security, data-integrity or operational impact. Use the role sequence in section 11.2, tailoring the participants and review gates to the risks.
+
+These are decision guides, not rigid size thresholds. If implementation reveals greater scope or risk than expected, pause and re-triage; move to a more coordinated path when warranted. Every change remains subject to repository permissions, required pull request reviews and security controls. A focused path does not mean bypassing review or merging one's own work.
+
+### 11.2 Feature lifecycle
+
+The full feature workflow, used when warranted, is:
 
 1. Business Owner receives a request.
 2. Business Owner clarifies business objectives.
@@ -908,7 +918,7 @@ The standard feature workflow is:
 13. The human owner reviews the contribution.
 14. The final result is reported.
 
-### 11.2 Review rejection
+### 11.3 Review rejection
 
 A rejected review does not terminate the workflow.
 
@@ -923,7 +933,7 @@ The responsible agent must:
 
 The workflow continues until the required approvals are obtained or the task is escalated.
 
-### 11.3 Additional requirements
+### 11.4 Additional requirements
 
 If new requirements arise during development:
 
@@ -936,7 +946,7 @@ If new requirements arise during development:
 
 New requirements must not silently expand the scope of an existing task.
 
-### 11.4 Failures and blocked tasks
+### 11.5 Failures and blocked tasks
 
 If an agent cannot complete a task:
 
@@ -949,9 +959,9 @@ If an agent cannot complete a task:
 
 Failed executions must not silently result in tasks being considered complete.
 
-### 11.5 Definition of Done
+### 11.6 Definition of Done
 
-A feature is considered complete when:
+For work using the full feature lifecycle, a feature is considered complete when:
 
 - Requirements are implemented.
 - Acceptance criteria are satisfied.
@@ -1244,9 +1254,9 @@ These capabilities can be introduced incrementally.
 
 ### 14.3 First operational milestone
 
-The first meaningful milestone is a complete feature development cycle.
+The first meaningful milestone is demonstrating both a focused change path and a complete feature development cycle for work that warrants it. The full cycle is a capability for substantial work, not a required process for every issue.
 
-A feature request should be processed through:
+For a substantial feature, the full workflow may be:
 
 1. Business Owner.
 2. Product Owner.
@@ -1321,7 +1331,7 @@ The architecture should evolve through incremental improvements.
 - Connect GitHub Issues to agent execution.
 - Implement sequential scheduling.
 - Introduce persistent behavioural feedback.
-- Complete the first autonomous feature workflow.
+- Demonstrate a focused change workflow and the first warranted full feature workflow.
 
 ### Stage 3 – Improved coordination
 

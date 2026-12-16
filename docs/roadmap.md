@@ -85,7 +85,7 @@ Phases are not necessarily strict chronological boundaries.
 
 Where dependencies permit, individual tasks may overlap.
 
-However, the first complete development workflow is the primary milestone.
+The first complete development workflow is an important capability milestone, but it should be used when the scope and risk warrant it. The factory must also handle small fixes through a focused path without unnecessary role handoffs.
 
 # Phase 0 – Organizational foundations
 
@@ -496,11 +496,11 @@ Verify that:
 
 ## Objective
 
-Complete an end-to-end feature development cycle using the defined roles, OpenHands and GitHub.
+Demonstrate both a focused path for a small change and an end-to-end feature development cycle for work that warrants the full role sequence, using OpenHands and GitHub.
 
-This is the most important milestone of the initial implementation.
+The full cycle is a capability, not the default process for every issue. The factory must select a proportionate workflow and escalate when scope or risk grows.
 
-The factory must demonstrate that it can develop software through collaboration rather than isolated coding sessions.
+The factory must demonstrate that it can develop software through collaboration rather than isolated coding sessions, without introducing unnecessary coordination overhead for small changes.
 
 ## Step 4.1 – Implement Business Owner workflow
 
@@ -546,6 +546,8 @@ The Architect must be able to:
 
 The Architect should produce a technical design before implementation where the feature requires one.
 
+For small, well-understood changes within existing architectural guardrails, the Developer may proceed without a separate design handoff. Escalate to the Architect when the change affects boundaries, interfaces or significant technical decisions.
+
 ## Step 4.4 – Implement Developer workflow
 
 The Developer must be able to:
@@ -577,6 +579,8 @@ The Tester must be able to:
 
 The Tester must work independently from the Developer's implementation decisions.
 
+Testing effort and independent Tester involvement should match the change's risk. Focused changes still receive relevant tests; the full independent testing role is used when the scope or risk justifies it.
+
 ## Step 4.6 – Implement QA workflow
 
 QA must be able to:
@@ -589,11 +593,13 @@ QA must be able to:
 - Identify maintainability issues.
 - Approve or reject implementations.
 
+The depth of QA review should be proportionate to risk. A focused pull request review may be sufficient for a small change; the full QA acceptance step is reserved for work that warrants it.
+
 Rejected reviews must result in additional development work.
 
 ## Step 4.7 – Implement Architect review
 
-The Architect reviews the completed implementation.
+Implement an Architect review path for changes with architectural impact. It is not a mandatory handoff for every focused change.
 
 The review covers:
 
@@ -617,7 +623,7 @@ The required approvals must be visible in GitHub.
 
 ## Step 4.9 – Implement Business Owner acceptance
 
-After technical reviews and internal integration, the Business Owner verifies the delivered result.
+For work requiring business acceptance, the Business Owner verifies the delivered result after the relevant technical reviews and internal integration.
 
 The Business Owner checks the original business requirements and acceptance criteria.
 
@@ -655,21 +661,20 @@ The factory provides a final report containing:
 
 ## Definition of Done
 
-- [ ] A real feature request can enter the system.
-- [ ] Business Owner can analyse it.
-- [ ] Product Owner can prepare actionable stories.
-- [ ] Architect can define the technical design.
+- [ ] A small, well-understood change can use a focused path with relevant checks and required review.
+- [ ] A substantial feature can enter the full lifecycle.
+- [ ] Business Owner can analyse business needs where needed.
+- [ ] Product Owner can prepare actionable requirements and acceptance criteria.
+- [ ] Architect can define technical design when the feature requires one.
 - [ ] Developer can implement the feature.
-- [ ] Tester can independently test it.
-- [ ] QA can review it.
-- [ ] Architect can verify architectural compliance.
-- [ ] Internal review and merge work.
-- [ ] Business Owner can accept or reject the result.
-- [ ] Human owner receives a contribution PR.
-- [ ] Human owner can approve the contribution.
-- [ ] A final report is generated.
+- [ ] Independent testing and QA can be engaged when the scope or risk warrants them.
+- [ ] Architectural review can be engaged when architectural impact warrants it.
+- [ ] Required internal review and merge controls work for both paths.
+- [ ] Business Owner can accept or reject the result when business acceptance is required.
+- [ ] The human owner receives a contribution PR when appropriate and can approve it.
+- [ ] The factory provides a final report proportionate to the work.
 
-**Milestone: The first autonomous feature development cycle is complete.**
+**Milestone: Both focused changes and warranted full feature cycles are handled appropriately.**
 
 # Phase 5 – Continuous improvement and organizational learning
 
@@ -1004,7 +1009,7 @@ The following tasks should be tackled first.
 | P0 | Validate OpenHands execution configuration | 2 |
 | P0 | Establish GitHub issue and PR workflow | 3 |
 | P1 | Implement sequential execution dispatching | 2 |
-| P1 | Complete first feature development cycle | 4 |
+| P1 | Demonstrate focused changes and a warranted full feature cycle | 4 |
 | P1 | Implement persistent behavioural feedback | 5 |
 | P2 | Improve credential separation | 6 |
 | P2 | Improve execution recovery and monitoring | 6 |

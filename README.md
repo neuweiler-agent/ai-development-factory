@@ -305,7 +305,9 @@ The existing rootless Docker implementation and its submitted [upstream PR](http
 
 ## 8. Execution workflow
 
-The intended feature development workflow is:
+The workflow is proportional to the change. Small, well-understood fixes and documentation changes use a focused path: clarify the task, make the change, run relevant checks and obtain the required review. They do not automatically require every organizational role or a full feature lifecycle.
+
+Substantial, cross-cutting, ambiguous or high-risk work uses the full feature development workflow:
 
 1. A user or external contributor creates a feature request as a GitHub Issue.
 2. Business Owner analyses the business requirement.
@@ -319,6 +321,8 @@ The intended feature development workflow is:
 10. A contribution pull request is created against the human owner's repository when appropriate.
 11. Business Owner verifies the delivered functionality.
 12. The human owner receives a report of the completed work.
+
+Choose the workflow based on impact, complexity, uncertainty, security implications and reversibility. Involve additional roles when the change warrants their expertise, and escalate to the fuller workflow if material risks or scope emerge during implementation. Required pull request reviews and security controls still apply to every change.
 
 Rejected reviews and additional requirements result in new or updated tasks and further execution cycles.
 

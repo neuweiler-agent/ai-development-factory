@@ -50,7 +50,16 @@ Small documentation corrections can be submitted directly through pull requests.
 
 ## 4. Development workflow
 
-Our standard workflow is:
+Choose a workflow proportionate to the change's impact, complexity, uncertainty, security implications and reversibility. Small, well-understood fixes and documentation changes do not need the full multi-role feature process.
+
+For a focused change:
+
+1. Clarify the task and its expected outcome.
+2. Make a scoped change.
+3. Run relevant tests and checks.
+4. Open a focused pull request and obtain the required review.
+
+For substantial, cross-cutting, ambiguous or high-risk work, use the fuller process:
 
 1. Create or select a GitHub Issue.
 2. Create a feature branch.
@@ -61,6 +70,8 @@ Our standard workflow is:
 7. Create a pull request referencing the issue.
 8. Address review feedback.
 9. Merge after approval.
+
+Involve Business Owner, Product Owner, Architect, Tester and QA according to the scope and risks; the full sequence is not automatic for every issue. Reassess and involve additional roles if material scope or risks emerge. Required review, security and branch-protection controls apply to all changes.
 
 Use descriptive branch names:
 

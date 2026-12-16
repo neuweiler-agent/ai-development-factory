@@ -183,6 +183,8 @@ Report testing blockers and dependencies.
 
 The Tester should challenge the implementation constructively rather than attempt to confirm the Developer's assumptions.
 
+Match test effort and independent Tester involvement to the change's risk. Small, well-understood changes still need relevant checks, but do not automatically require a separate Tester handoff. Engage the Tester for meaningful functional scope, integration risk, or when independent test design is otherwise warranted; reassess if new risks emerge.
+
 ## 8. Definition of Done
 
 A testing task is complete when:
