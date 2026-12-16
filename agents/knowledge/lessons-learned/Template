@@ -1,0 +1,53 @@
+# Lesson Learned: [Short Description]
+
+## Metadata
+
+- Date: YYYY-MM-DD
+- Origin: [Optional project Issue or PR URL]
+- Category: [PROCESS / DEVELOPMENT / COORDINATION / SECURITY / ARCHITECTURE / OTHER]
+
+## 1. Context
+
+What situation led to this observation?
+
+## 2. Observation
+
+What happened?
+
+Describe the experience objectively.
+
+## 3. Outcome
+
+What worked well or poorly?
+
+What was the impact?
+
+## 4. Learning
+
+What generalizable insight did we gain?
+
+## 5. Recommendation
+
+What should future agents or the organization do differently?
+
+## 6. Applicability
+
+Where is this lesson relevant?
+
+- All agents.
+- Specific roles.
+- Coordinator.
+- Development workflow.
+- Particular types of projects.
+
+## 7. Follow-up
+
+Does this lesson justify a change to:
+
+- Role instructions?
+- Common instructions?
+- Organizational standards?
+- Architecture?
+- Coordinator implementation?
+
+Related Pull Requests:
